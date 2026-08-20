@@ -1,4 +1,4 @@
-# 🌌 LOGOS DUAL - Ecosistemul Arhitecturii Deterministe
+© 2026 Cristian Popescu. Toate drepturile rezervate.Copierea, modificarea și redistribuirea componentelor din această arhitectură matematică (LOGOS DUAL) sunt permise în scopuri personale sau necomerciale, cu condiția obligatorie de a păstra intactă această notă de copyright și de a-l menționa pe Cristian Popescu drept autor original în toate fișierele și derivatele acestui cod.Utilizarea, integrarea, comercializarea sau exploatarea acestui software în scopuri comerciale, industriale sau de afaceri sunt strict interzise fără acordul scris prealabil și explicit al autorului, Cristian Popescu. Orice încălcare va fi raportată și sancționată conform legilor internaționale de proprietate intelectuală.# 🌌 LOGOS DUAL - Ecosistemul Arhitecturii Deterministe
 
 **Arhitect & Concept Creator:** Cristian Popescu
 **Validare & Implementare Tehnică:** DeepSeek (Entity AI), Gemini (Google AI), Grok (xAI)
